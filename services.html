@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Find a city service | City of Eau Claire prototype</title>
+<meta name="description" content="Search and filter City of Eau Claire services in an accessible prototype by DynamicDuo LLC.">
+<link rel="icon" href="assets/logo.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
+<script src="assets/finder.js" defer></script>
+<script src="https://dynamicduo.io/demo-tracker.js" data-demo="eau-claire" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="proto" role="note" aria-label="Prototype notice"><strong>Prototype by DynamicDuo LLC, not an official City site.</strong></div>
+
+ <div class="wrap brandrow">
+  <a class="brand" href="index.html"><img src="assets/logo.png" width="241" height="99" alt="City of Eau Claire, prototype home"></a>
+  <div class="header-actions">
+   <a class="util" href="https://www.eauclairewi.gov/461/ADA---Americans-with-Disabilities-Act-In">ADA information</a>
+   <a class="btn pay" href="https://eauclairewi.munisselfservice.com/citizens/default.aspx">Pay a bill</a>
+   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
+  </div>
+ </div>
+ <nav class="nav" id="site-nav" aria-label="Main"><div class="wrap"><ul>
+   <li><a href="index.html">Home</a></li>
+   <li><a href="services.html" aria-current="page">Services</a></li>
+   <li><a href="parks.html">Parks, Forestry & Cemetery</a></li>
+   <li><a href="news.html">News & events</a></li>
+   <li><a href="accessibility.html">Accessibility</a></li>
+ </ul></div></nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+ <div class="page-head dark"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Services</li></ol></nav>
+  <p class="eyebrow">Services finder</p>
+  <h1>Find a city service</h1>
+  <p>Search by what you want to do, like "pay a bill", "permit", or "vote". Results update as you type and are announced to screen readers.</p>
+ </div></div>
+ <div class="section"><div class="wrap finder" id="finder">
+  <form id="finder-form" role="search" aria-label="Find a city service">
+   <div class="field">
+    <label for="q">Search services</label>
+    <input id="q" name="q" type="search" autocomplete="off" aria-describedby="q-help">
+    <p class="hint" id="q-help">Use everyday words. For example, "pothole" finds SeeClickFix.</p>
+   </div>
+   <details class="filters-box" id="filters-box" open><summary>Filter by topic</summary>
+   <fieldset class="filters">
+    <legend class="visually-hidden">Filter by topic</legend>
+    <div class="choice"><input type="radio" id="cat-all" name="cat" value="" checked><label for="cat-all">All topics</label></div>
+    <div class="choice"><input type="radio" id="cat-0" name="cat" value="Bills and payments"><label for="cat-0">Bills and payments</label></div>
+       <div class="choice"><input type="radio" id="cat-1" name="cat" value="Report a problem"><label for="cat-1">Report a problem</label></div>
+       <div class="choice"><input type="radio" id="cat-2" name="cat" value="Building and business"><label for="cat-2">Building and business</label></div>
+       <div class="choice"><input type="radio" id="cat-3" name="cat" value="Parks and recreation"><label for="cat-3">Parks and recreation</label></div>
+       <div class="choice"><input type="radio" id="cat-4" name="cat" value="Parking and streets"><label for="cat-4">Parking and streets</label></div>
+       <div class="choice"><input type="radio" id="cat-5" name="cat" value="City government"><label for="cat-5">City government</label></div>
+       <div class="choice"><input type="radio" id="cat-6" name="cat" value="Safety"><label for="cat-6">Safety</label></div>
+       <div class="choice"><input type="radio" id="cat-7" name="cat" value="Accessibility"><label for="cat-7">Accessibility</label></div>
+       <div class="choice"><input type="radio" id="cat-8" name="cat" value="News and meetings"><label for="cat-8">News and meetings</label></div>
+   
+   </fieldset>
+   </details>
+   <div class="actions"><button class="btn" type="submit">Search</button><button class="btn secondary" type="button" id="clear-search">Clear search</button></div>
+  </form>
+  <div>
+   <h2 class="results-title">Search results</h2>
+   <p class="count" id="result-count" role="status"></p>
+   <ul class="results" id="results" aria-label="Search results"></ul>
+   <div id="no-results" hidden class="callout">
+    <h2>No matching services</h2>
+    <p>Try a different word, choose "All topics", or <a href="https://www.eauclairewi.gov/Directory">use the city directory to find a contact</a>.</p>
+   </div>
+   <noscript><p>Search needs JavaScript. You can also <a href="https://www.eauclairewi.gov/sitemap">browse the official city site map</a>.</p></noscript>
+   <p class="hint" style="margin-top:18px">Links marked as city pages open the official City of Eau Claire website or its service providers.</p>
+  </div>
+ </div></div>
+
+</main>
+<footer class="site-footer on-dark"><div class="wrap">
+ <div class="footer-grid">
+  <div>
+   <h2>Eau Claire City Hall</h2>
+   <address>203 S. Farwell Street<br>Eau Claire, Wisconsin 54703</address>
+   <p style="margin-top:10px">Monday: 7:30 a.m. to 6:00 p.m.<br>Tuesday to Thursday: 7:30 a.m. to 4:30 p.m.<br>Friday: Closed</p>
+  </div>
+  <div>
+   <h2>Prototype pages</h2>
+   <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services finder</a></li>
+    <li><a href="parks.html">Parks, Forestry &amp; Cemetery</a></li>
+    <li><a href="news.html">News &amp; events</a></li>
+    <li><a href="accessibility.html">Accessibility statement</a></li>
+   </ul>
+  </div>
+  <div>
+   <h2>Official city links</h2>
+   <ul>
+    <li><a href="https://www.eauclairewi.gov/">Official City of Eau Claire website</a></li>
+    <li><a href="https://www.eauclairewi.gov/Directory">City directory</a></li>
+    <li><a href="https://www.eauclairewi.gov/461/ADA---Americans-with-Disabilities-Act-In">ADA information</a></li>
+    <li><a href="https://www.eauclairewi.gov/site/accessibility">Current website accessibility statement</a></li>
+    <li><a href="https://www.eauclairewi.gov/sitemap">Official site map</a></li>
+   </ul>
+  </div>
+ </div>
+ <p class="footer-note">Prototype by DynamicDuo LLC, not an official City site. Prepared using public information from eauclairewi.gov on December 29, 2026. The City of Eau Claire has not endorsed this prototype. <a href="https://dynamicduo.io">dynamicduo.io</a></p>
+</div></footer>
+</body>
+</html>

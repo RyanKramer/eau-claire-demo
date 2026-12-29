@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Accessibility | City of Eau Claire prototype</title>
+<meta name="description" content="Accessibility statement for the City of Eau Claire prototype by DynamicDuo LLC: WCAG 2.1 AA and DOJ Title II.">
+<link rel="icon" href="assets/logo.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
+<script src="https://dynamicduo.io/demo-tracker.js" data-demo="eau-claire" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="proto" role="note" aria-label="Prototype notice"><strong>Prototype by DynamicDuo LLC, not an official City site.</strong></div>
+
+ <div class="wrap brandrow">
+  <a class="brand" href="index.html"><img src="assets/logo.png" width="241" height="99" alt="City of Eau Claire, prototype home"></a>
+  <div class="header-actions">
+   <a class="util" href="https://www.eauclairewi.gov/461/ADA---Americans-with-Disabilities-Act-In">ADA information</a>
+   <a class="btn pay" href="https://eauclairewi.munisselfservice.com/citizens/default.aspx">Pay a bill</a>
+   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
+  </div>
+ </div>
+ <nav class="nav" id="site-nav" aria-label="Main"><div class="wrap"><ul>
+   <li><a href="index.html">Home</a></li>
+   <li><a href="services.html">Services</a></li>
+   <li><a href="parks.html">Parks, Forestry & Cemetery</a></li>
+   <li><a href="news.html">News & events</a></li>
+   <li><a href="accessibility.html" aria-current="page">Accessibility</a></li>
+ </ul></div></nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+ <div class="page-head dark"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Accessibility</li></ol></nav>
+  <p class="eyebrow">Accessibility statement</p>
+  <h1>Accessibility</h1>
+  <p>How this prototype approaches WCAG 2.1 Level AA and the U.S. Department of Justice Title II web rule, and how it was tested.</p>
+ </div></div>
+ <div class="section"><div class="wrap dept-layout">
+  <div>
+   <section aria-labelledby="goal-title">
+    <h2 id="goal-title">Our goal for this prototype</h2>
+    <p>This prototype shows how Eau Claire's website could meet WCAG 2.1 Level AA, the standard named in the DOJ rule for state and local government websites and apps under Title II of the Americans with Disabilities Act.</p>
+    <p>Under that rule, public entities serving 50,000 or more people must meet WCAG 2.1 AA by April 26, 2027. The DOJ moved this date from April 24, 2026.</p>
+    <p>The city's current <a href="https://www.eauclairewi.gov/site/accessibility">website accessibility statement</a> refers to WCAG 2.0 A and AA. This prototype is built to the WCAG 2.1 AA standard instead.</p>
+   </section>
+
+   <section aria-labelledby="features-title" style="margin-top:32px">
+    <h2 id="features-title">Accessibility features you can see</h2>
+    <ul class="checklist">
+     <li><strong>Skip link.</strong> Press Tab when a page loads to jump straight to the main content.</li>
+     <li><strong>Visible focus.</strong> A thick outline shows where you are when you use a keyboard.</li>
+     <li><strong>Keyboard navigation.</strong> Every link, button, menu, filter, and editor field works without a mouse. Press Escape to close the mobile menu.</li>
+     <li><strong>Clear structure.</strong> One main heading per page, logical heading levels, landmarks, and real lists.</li>
+     <li><strong>Color contrast.</strong> Text and controls use color combinations that meet AA contrast.</li>
+     <li><strong>Reduced motion.</strong> If your device asks for reduced motion, the prototype turns off animation and smooth scrolling.</li>
+     <li><strong>Alt text.</strong> The city logo has alternative text. Decorative drawings are hidden from screen readers.</li>
+     <li><strong>Labeled forms.</strong> Every field has a visible label, hints are linked to the field, and errors are explained in text.</li>
+     <li><strong>Status messages.</strong> Search result counts and saved changes are announced to screen readers.</li>
+     <li><strong>Plain language.</strong> Short sentences, everyday words, and descriptive link text.</li>
+     <li><strong>Phone and zoom friendly.</strong> Pages reflow at 320 pixels wide and at 200% and 400% zoom without sideways scrolling.</li>
+     <li><strong>Large touch targets.</strong> Buttons and menu items are at least 44 pixels tall.</li>
+    </ul>
+    <p style="margin-top:16px">No video is used in this prototype. If video is added later, it would include captions, and audio-only content would include a transcript.</p>
+   </section>
+
+   <section aria-labelledby="overlay-title" style="margin-top:32px">
+    <h2 id="overlay-title">Fixing the code, not covering it</h2>
+    <p>Accessibility overlays and widgets can change how a page looks, but they do not repair the underlying HTML. Screen reader and keyboard users still run into problems such as lists that are not marked up as lists. This prototype builds accessibility into the page structure, and gives staff an editor that keeps headings, labels, and links correct.</p>
+   </section>
+
+   <section aria-labelledby="tested-title" style="margin-top:32px">
+    <h2 id="tested-title">How this was tested</h2>
+    <ul>
+     <li>Automated checks with axe-core for WCAG 2.0 and 2.1 Level A and AA rules, plus best practices, on every page.</li>
+     <li>Automated checks with Pa11y on every page.</li>
+     <li>Google Lighthouse accessibility and performance scores on mobile and desktop.</li>
+     <li>Keyboard-only checks: skip link, menu, search, filters, and the staff editor.</li>
+     <li>Screen widths of 320, 390, 768, and 1366 pixels, plus 200% zoom.</li>
+     <li>Reduced motion and forced colors settings.</li>
+    </ul>
+    <p>Automated tools find many problems but not all of them. A full review would also include testing with screen readers such as NVDA, JAWS, and VoiceOver, and ideally with people who use assistive technology.</p>
+   </section>
+  </div>
+  <aside aria-label="Accessibility contacts">
+   <div class="panel">
+    <h2 style="font-size:1.15rem;font-family:var(--sans);font-weight:700">City ADA Coordinator</h2>
+    <p>Anoosheh Hamzehee<br>ADA Coordinator<br>City of Eau Claire<br>203 S. Farwell Street<br>Eau Claire, WI 54703</p>
+    <p>Phone: <a href="tel:+17158394902">715-839-4902</a><br>Monday through Thursday, 7:30 a.m. to 4:30 p.m.</p>
+    <p style="margin:0"><a href="https://www.eauclairewi.gov/461/ADA---Americans-with-Disabilities-Act-In">ADA notice, coordinator designation, and grievance procedure</a></p>
+   </div>
+   <div class="panel" style="margin-top:18px">
+    <h2 style="font-size:1.15rem;font-family:var(--sans);font-weight:700">About this prototype</h2>
+    <p style="margin:0">Prototype by DynamicDuo LLC, not an official City site. Feedback about this prototype can go to <a href="mailto:ryan@dynamicduo.io">ryan@dynamicduo.io</a>.</p>
+   </div>
+  </aside>
+ </div></div>
+
+</main>
+<footer class="site-footer on-dark"><div class="wrap">
+ <div class="footer-grid">
+  <div>
+   <h2>Eau Claire City Hall</h2>
+   <address>203 S. Farwell Street<br>Eau Claire, Wisconsin 54703</address>
+   <p style="margin-top:10px">Monday: 7:30 a.m. to 6:00 p.m.<br>Tuesday to Thursday: 7:30 a.m. to 4:30 p.m.<br>Friday: Closed</p>
+  </div>
+  <div>
+   <h2>Prototype pages</h2>
+   <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services finder</a></li>
+    <li><a href="parks.html">Parks, Forestry &amp; Cemetery</a></li>
+    <li><a href="news.html">News &amp; events</a></li>
+    <li><a href="accessibility.html">Accessibility statement</a></li>
+   </ul>
+  </div>
+  <div>
+   <h2>Official city links</h2>
+   <ul>
+    <li><a href="https://www.eauclairewi.gov/">Official City of Eau Claire website</a></li>
+    <li><a href="https://www.eauclairewi.gov/Directory">City directory</a></li>
+    <li><a href="https://www.eauclairewi.gov/461/ADA---Americans-with-Disabilities-Act-In">ADA information</a></li>
+    <li><a href="https://www.eauclairewi.gov/site/accessibility">Current website accessibility statement</a></li>
+    <li><a href="https://www.eauclairewi.gov/sitemap">Official site map</a></li>
+   </ul>
+  </div>
+ </div>
+ <p class="footer-note">Prototype by DynamicDuo LLC, not an official City site. Prepared using public information from eauclairewi.gov on December 29, 2026. The City of Eau Claire has not endorsed this prototype. <a href="https://dynamicduo.io">dynamicduo.io</a></p>
+</div></footer>
+</body>
+</html>

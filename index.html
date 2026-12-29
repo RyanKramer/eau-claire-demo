@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>City of Eau Claire | Accessible website prototype</title>
+<meta name="description" content="An unofficial, accessible prototype of the City of Eau Claire website prepared by DynamicDuo LLC.">
+<link rel="icon" href="assets/logo.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
+<script src="https://dynamicduo.io/demo-tracker.js" data-demo="eau-claire" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<div class="proto" role="note" aria-label="Prototype notice"><strong>Prototype by DynamicDuo LLC, not an official City site.</strong></div>
+
+ <div class="wrap brandrow">
+  <a class="brand" href="index.html"><img src="assets/logo.png" width="241" height="99" alt="City of Eau Claire, prototype home"></a>
+  <div class="header-actions">
+   <a class="util" href="https://www.eauclairewi.gov/461/ADA---Americans-with-Disabilities-Act-In">ADA information</a>
+   <a class="btn pay" href="https://eauclairewi.munisselfservice.com/citizens/default.aspx">Pay a bill</a>
+   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
+  </div>
+ </div>
+ <nav class="nav" id="site-nav" aria-label="Main"><div class="wrap"><ul>
+   <li><a href="index.html" aria-current="page">Home</a></li>
+   <li><a href="services.html">Services</a></li>
+   <li><a href="parks.html">Parks, Forestry & Cemetery</a></li>
+   <li><a href="news.html">News & events</a></li>
+   <li><a href="accessibility.html">Accessibility</a></li>
+ </ul></div></nav>
+</header>
+<main id="main" tabindex="-1">
+
+ <div class="wrap" id="notice-area" hidden><div class="notice" role="region" aria-label="City notice"><p><strong>City notice:</strong> <span id="notice-text"></span></p></div></div>
+ <div class="hero dark"><div class="wrap hero-inner">
+  <div class="hero-copy">
+   <p class="eyebrow">Eau Claire, Wisconsin</p>
+   <h1>How can we help you today?</h1>
+   <p class="lede">Search city services, pay a bill, report a problem, or find meetings and news. Everything here links to the official City of Eau Claire pages.</p>
+   <form class="hero-search" action="services.html" method="get" role="search" aria-label="Search city services">
+    <label for="home-q">Search city services</label>
+    <div class="search-row">
+     <input id="home-q" name="q" type="search" autocomplete="off" aria-describedby="home-q-help">
+     <button class="btn" type="submit">Search</button>
+    </div>
+    <p class="hint" id="home-q-help">Try "permit", "voting", "bus", or "rink".</p>
+   </form>
+  </div>
+  <svg class="hero-art" viewBox="0 0 420 340" aria-hidden="true" focusable="false">
+   <path d="M55 315V170a155 155 0 0 1 310 0v145Z" fill="#1b5650"/>
+   <circle cx="267" cy="105" r="52" fill="#f2b66d"/>
+   <path d="M55 193 125 130l60 55 58-44 122 83v91H55Z" fill="#2f6b5e"/>
+   <path d="M82 247v-84h43v-23h39v107Zm139-24v-101h36v125Zm42 0v-72h43v72Zm-81 0v-65h30v65Z" fill="#0d3b3a"/>
+   <path d="M55 236c92-35 160 20 310-12v91H55Z" fill="#a7d4ce"/>
+   <path d="M65 256c78-19 111 18 190 1s90-12 110-12M56 283c80-20 126 8 192-4s85-7 117-5M55 309c91-15 150 6 310-8" fill="none" stroke="#2b7370" stroke-width="7"/>
+   <path d="M319 228h12v-55h-12Z" fill="#0d3b3a"/><path d="m292 191 33-70 34 70Z" fill="#0d3b3a"/>
+  </svg>
+ </div></div>
+
+ <section class="quick" aria-labelledby="quick-title"><div class="wrap">
+  <h2 id="quick-title" class="visually-hidden">Popular tasks</h2>
+  <ul>
+   <li><a href="https://eauclairewi.munisselfservice.com/citizens/default.aspx"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Pay a city bill</a></li>
+   <li><a href="https://www.eauclairewi.gov/203/"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Report a problem</a></li>
+   <li><a href="https://www.eauclairewi.gov/603/Inspections"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Apply for a permit</a></li>
+   <li><a href="https://www.eauclairewi.gov/568"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16v10H4z"/><path d="M9 10V6l3-3 3 3v4M9 15l2 2 4-4"/></svg>Register to vote</a></li>
+  </ul>
+ </div></section>
+
+ <section class="section" aria-labelledby="explore-title"><div class="wrap">
+  <p class="eyebrow">Explore the prototype</p>
+  <h2 id="explore-title">Find what you need</h2>
+  <div class="grid cols-3">
+   <article class="card"><h3><a href="services.html">Services finder</a></h3><p>Search or filter more than 40 city services by topic, such as bills, permits, recreation, and elections.</p></article>
+   <article class="card"><h3><a href="parks.html">Parks, Forestry &amp; Cemetery</a></h3><p>A sample department page with plain-language summaries, key facts, and links to reservations, trails, and trees.</p></article>
+   <article class="card"><h3><a href="news.html">News &amp; events</a></h3><p>Recent city news and upcoming January 2027 public meetings, each with a clear date and location.</p></article>
+  </div>
+ </div></section>
+
+ <section class="section alt" id="news" aria-labelledby="news-title"><div class="wrap news-layout">
+  <div>
+   <p class="eyebrow">Around the city</p>
+   <h2 id="news-title">Latest city news</h2>
+   <ul class="news-list" id="news-list">
+    <li><time datetime="2026-12-28">December 28, 2026</time><div><h3><a href="https://www.eauclairewi.gov/CivicAlerts.aspx?AID=95">2026 Outdoor Rink Update</a></h3></div></li>
+    <li><time datetime="2026-12-23">December 23, 2026</time><div><h3><a href="https://www.eauclairewi.gov/CivicAlerts.aspx?AID=93">City Manager's Update</a></h3></div></li>
+    <li><time datetime="2026-12-22">December 22, 2026</time><div><h3><a href="https://www.eauclairewi.gov/CivicAlerts.aspx?AID=91">2026 Outdoor Rinks Update</a></h3></div></li>
+    <li><time datetime="2026-12-10">December 10, 2026</time><div><h3><a href="https://www.eauclairewi.gov/CivicAlerts.aspx?AID=87">City of Eau Claire Update</a></h3></div></li>
+   </ul>
+   <p style="margin-top:20px"><a href="news.html">See all news and events in this prototype</a></p>
+  </div>
+  <div class="panel">
+   <h3>Coming up in January</h3>
+   <ul class="events">
+    <li><div class="datebox" aria-hidden="true"><span class="m">Jan</span><span class="d">4</span></div><div><h3><a href="https://www.eauclairewi.gov/Calendar.aspx?EID=1010&month=1&year=2027&day=29&calType=0">Plan Commission<span class="visually-hidden">, January 4, 2027</span></a></h3><p><time datetime="2027-01-04T18:00">Monday, January 4, 6:00 p.m.</time><br>Council Chambers, City Hall</p></div></li>
+    <li><div class="datebox" aria-hidden="true"><span class="m">Jan</span><span class="d">11</span></div><div><h3><a href="https://www.eauclairewi.gov/Calendar.aspx?EID=950&month=1&year=2027&day=29&calType=0">City Council Public Hearing<span class="visually-hidden">, January 11, 2027</span></a></h3><p><time datetime="2027-01-11T18:00">Monday, January 11, 6:00 p.m.</time><br>Council Chambers, City Hall</p></div></li>
+    <li><div class="datebox" aria-hidden="true"><span class="m">Jan</span><span class="d">12</span></div><div><h3><a href="https://www.eauclairewi.gov/Calendar.aspx?EID=974&month=1&year=2027&day=29&calType=0">City Council Legislative Session<span class="visually-hidden">, January 12, 2027</span></a></h3><p><time datetime="2027-01-12T16:00">Tuesday, January 12, 4:00 p.m.</time><br>Council Chambers, City Hall</p></div></li>
+   </ul>
+   <p style="margin:14px 0 0"><a href="https://www.eauclairewi.gov/calendar.aspx">View the official city calendar</a></p>
+  </div>
+ </div></section>
+
+ <section class="section" aria-labelledby="access-home-title"><div class="wrap grid cols-2">
+  <div>
+   <p class="eyebrow">Accessibility</p>
+   <h2 id="access-home-title">Built to meet WCAG 2.1 AA</h2>
+   <p>This prototype uses real headings, labeled forms, visible keyboard focus, strong color contrast, and plain language. It does not rely on an accessibility overlay.</p>
+   <p><a class="btn secondary" href="accessibility.html">Read the accessibility approach</a></p>
+  </div>
+  <div>
+   <p class="eyebrow">Need an accommodation?</p>
+   <h2>Contact the ADA Coordinator</h2>
+   <p>Anoosheh Hamzehee, ADA Coordinator, 203 S. Farwell Street, Eau Claire, WI 54703. Phone <a href="tel:+17158394902">715-839-4902</a>, Monday through Thursday, 7:30 a.m. to 4:30 p.m.</p>
+   <p><a href="https://www.eauclairewi.gov/461/ADA---Americans-with-Disabilities-Act-In">City ADA information and grievance procedure</a></p>
+  </div>
+ </div></section>
+
+ <section class="section staff" id="staff" aria-labelledby="staff-title"><div class="wrap">
+  <p class="eyebrow">For city staff</p>
+  <h2 id="staff-title">Try editing this homepage</h2>
+  <p class="lede">Change the city notice and edit news headlines. Every field has a label, errors are explained in text, and updates are announced to screen readers. Changes stay only in this browser. This is a demonstration, not a production content management system.</p>
+  <details class="editor-box" id="editor-details"><summary>Open the staff content editor</summary>
+   <form class="editor" id="editor">
+    <div class="field"><label for="notice">City notice (optional)</label><p class="hint" id="notice-help">Shown at the top of the homepage. Leave empty to hide the notice.</p><input id="notice" maxlength="240" aria-describedby="notice-help"></div>
+    <div id="news-fields"></div>
+    <div class="actions"><button class="btn" type="submit">Save preview changes</button><button class="btn secondary" type="button" id="add-news">Add a news item</button><button class="btn secondary" type="button" id="reset">Restore original content</button></div>
+    <p class="status" id="editor-status" role="status"></p>
+   </form>
+  </details>
+ </div></section>
+
+</main>
+<footer class="site-footer on-dark"><div class="wrap">
+ <div class="footer-grid">
+  <div>
+   <h2>Eau Claire City Hall</h2>
+   <address>203 S. Farwell Street<br>Eau Claire, Wisconsin 54703</address>
+   <p style="margin-top:10px">Monday: 7:30 a.m. to 6:00 p.m.<br>Tuesday to Thursday: 7:30 a.m. to 4:30 p.m.<br>Friday: Closed</p>
+  </div>
+  <div>
+   <h2>Prototype pages</h2>
+   <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services finder</a></li>
+    <li><a href="parks.html">Parks, Forestry &amp; Cemetery</a></li>
+    <li><a href="news.html">News &amp; events</a></li>
+    <li><a href="accessibility.html">Accessibility statement</a></li>
+   </ul>
+  </div>
+  <div>
+   <h2>Official city links</h2>
+   <ul>
+    <li><a href="https://www.eauclairewi.gov/">Official City of Eau Claire website</a></li>
+    <li><a href="https://www.eauclairewi.gov/Directory">City directory</a></li>
+    <li><a href="https://www.eauclairewi.gov/461/ADA---Americans-with-Disabilities-Act-In">ADA information</a></li>
+    <li><a href="https://www.eauclairewi.gov/site/accessibility">Current website accessibility statement</a></li>
+    <li><a href="https://www.eauclairewi.gov/sitemap">Official site map</a></li>
+   </ul>
+  </div>
+ </div>
+ <p class="footer-note">Prototype by DynamicDuo LLC, not an official City site. Prepared using public information from eauclairewi.gov on December 29, 2026. The City of Eau Claire has not endorsed this prototype. <a href="https://dynamicduo.io">dynamicduo.io</a></p>
+</div></footer>
+</body>
+</html>
